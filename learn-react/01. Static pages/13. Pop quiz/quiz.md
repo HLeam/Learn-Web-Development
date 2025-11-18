@@ -20,6 +20,7 @@ Need a wrapper
 
 4. What does it mean for something to be "declarative" instead of "imperative"?
 Imperative, means that you have to like write everything out 
-Declarative is more abstracted a way .
+Declarative is more abstracted a way and you can just give a thing you want to be done
 
 5. What does it mean for something to be "composable"?
+To be able to create components that are reuseable (chucks of reuseable sections)

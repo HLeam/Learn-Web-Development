@@ -19,9 +19,10 @@ Don't use innerHTML to accomplish any of this.
     
 */
 
+const rootDiv = document.getElementById("root")
 
-let element = document.createElement("h1")
-element.textContent("hello")
-element.className = "header"
+const h1 = document.createElement('h1')
+h1.textContent = "Hello World"
+h1.className = "header"
 
-document.getElementById("root").appendChild(element)
+rootDiv.appendChild(h1)

@@ -11,11 +11,10 @@ import { createRoot } from 'react-dom/client'
 const root = createRoot(document.getElementById('root'))
 
 root.render(
-    <main>
-        <img src='react-logo.png' width="40px"></img>
-        <h1>Hello</h1>
-        <ul>
-            <li>what</li>
-        </ul>
-    </main>
+    < >
+        <img src="react-logo.png" alt="react-logo" width={"40px"} />
+        <h1>
+            Hello World
+        </h1>
+    </ >
 )
